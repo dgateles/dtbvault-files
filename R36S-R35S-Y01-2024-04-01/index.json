@@ -1,0 +1,16 @@
+[
+  {
+    "file": "rk3326-r35s-linux.dtb",
+    "type": "dtb",
+    "sha256": "cdbb150c449b879d0d0d2d506deb8b942ccc11e7c9d9e548f2b3b70e7751c8bb",
+    "console": "R36S",
+    "boardRevision": "R35S-Y01-2024-04-01",
+    "manufacturer": "Hardkernel",
+    "soc": "RK3326",
+    "ram": "1GB",
+    "panelType": null,
+    "sourceSystem": "ArkOS",
+    "origin": "Original SD",
+    "slug": "rk3326-r35s-linux-hKvdk8eC"
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "file": "rk3326-batlexp-linux.dtb",
+    "type": "dtb",
+    "sha256": "8811ecf8ce11d064e9369e5bd81851b10060dd95545cb1e06c0ecdbee3667c78",
+    "console": "BatleXP G350",
+    "boardRevision": "v0",
+    "manufacturer": "BatleXP",
+    "soc": "RK3326",
+    "ram": "1GB",
+    "panelType": null,
+    "sourceSystem": "EmuELEC",
+    "origin": "Original SD",
+    "slug": "rk3326-batlexp-linux-7h35HWg9"
+  }
+]

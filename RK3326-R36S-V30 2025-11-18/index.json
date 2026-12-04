@@ -1,0 +1,16 @@
+[
+  {
+    "file": "rk3326-r36s-linux.dtb",
+    "type": "dtb",
+    "sha256": "2219c29edc6edad6323af97b7c79f94427e4145d3508f0999837fec17b2b55dd",
+    "console": "RK3326",
+    "boardRevision": "R36S-V30 2025-11-18",
+    "manufacturer": "Game Console",
+    "soc": "RK3326",
+    "ram": "1GB",
+    "panelType": null,
+    "sourceSystem": "Darkosre",
+    "origin": "original sd",
+    "slug": "rk3326-r36s-linux-vj9fZ588"
+  }
+]

@@ -12,5 +12,33 @@
     "sourceSystem": "ArkOS",
     "origin": "dArkOSRE_R36_trixie_03082026",
     "slug": "rk3326-r36s-linux-ttEIvTQJ"
+  },
+  {
+    "file": "rk3326-evb-lp3-v12-linux.dtb",
+    "type": "dtb",
+    "sha256": "032b902510f46aa124716e6d5641ac4d120bfe706e88fb313e208dacd05d97a9",
+    "console": "RK3326",
+    "boardRevision": "v12",
+    "manufacturer": "Rockchip",
+    "soc": "RK3326",
+    "ram": "1GB",
+    "panelType": null,
+    "sourceSystem": "Emuelek",
+    "origin": "Original SD",
+    "slug": "rk3326-evb-lp3-v12-linux-dtlSSgzf"
+  },
+  {
+    "file": "rk3326-evb-lp3-v12-linux-5e3cd1fd.dtb",
+    "type": "dtb",
+    "sha256": "5e3cd1fddaabf9f6aa09f127ffcc0445e5fa75842cd640cc76d0622228fadfb5",
+    "console": "RK3326",
+    "boardRevision": "v12",
+    "manufacturer": "Rockchip",
+    "soc": "RK3326",
+    "ram": "1GB",
+    "panelType": null,
+    "sourceSystem": "Emuelec",
+    "origin": "Original SD",
+    "slug": "rk3326-evb-lp3-v12-linux-A6Q354Jf"
   }
 ]

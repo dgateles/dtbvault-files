@@ -1,0 +1,16 @@
+[
+  {
+    "file": "rk3326-rg351mp-linux.dtb",
+    "type": "dtb",
+    "sha256": "89f60796178b51570fc75d61ad13ba180146481f131c41464a6394ce7d97b8fd",
+    "console": "RK3326",
+    "boardRevision": "R36S-V21 2024-12-18 2604",
+    "manufacturer": "Game Console",
+    "soc": "RK3326",
+    "ram": "1GB",
+    "panelType": null,
+    "sourceSystem": "ArkOS",
+    "origin": "Original SD",
+    "slug": "rk3326-rg351mp-linux-1lepCekX"
+  }
+]

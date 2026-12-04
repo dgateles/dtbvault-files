@@ -1,0 +1,16 @@
+[
+  {
+    "file": "rf3536k3ka.dtb",
+    "type": "dtb",
+    "sha256": "b7bb5151de7a8bb278d05158d8a315c3ae54c07014c5850e0fabd7343bb597d2",
+    "console": "R36S",
+    "boardRevision": "V20 2025-11-10 2547",
+    "manufacturer": "Rockchip",
+    "soc": "RK3326",
+    "ram": "2GB",
+    "panelType": null,
+    "sourceSystem": "ArkOS",
+    "origin": "Original SD",
+    "slug": "rf3536k3ka-zO_K7P4z"
+  }
+]
