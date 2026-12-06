@@ -40,5 +40,19 @@
     "sourceSystem": "Emuelec",
     "origin": "Original SD",
     "slug": "rk3326-evb-lp3-v12-linux-A6Q354Jf"
+  },
+  {
+    "file": "rk3326-evb-lp3-v12-linux-9ba3238f.dtb",
+    "type": "dtb",
+    "sha256": "9ba3238fc9f37ab299db36331d3ec5039d820cf910e782dd2b47b0a76532da9f",
+    "console": "RK3326",
+    "boardRevision": "v12",
+    "manufacturer": "Rockchip",
+    "soc": "RK3326",
+    "ram": "1GB",
+    "panelType": null,
+    "sourceSystem": "EmuElec",
+    "origin": "Original SD",
+    "slug": "rk3326-evb-lp3-v12-linux-nc1Vt7DJ"
   }
 ]
