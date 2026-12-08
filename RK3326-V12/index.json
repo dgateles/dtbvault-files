@@ -54,5 +54,19 @@
     "sourceSystem": "EmuElec",
     "origin": "Original SD",
     "slug": "rk3326-evb-lp3-v12-linux-nc1Vt7DJ"
+  },
+  {
+    "file": "rfk38g3sa.dtb",
+    "type": "dtb",
+    "sha256": "143b7e245c823e6d81893fd795c2ca89c3573a3bbf4ce2cb7233f1736b55e5d4",
+    "console": "RK3326",
+    "boardRevision": "v12",
+    "manufacturer": "Rockchip",
+    "soc": "RK3326",
+    "ram": "1GB",
+    "panelType": null,
+    "sourceSystem": "Emuelec",
+    "origin": "Original SD",
+    "slug": "rfk38g3sa-LlWXyrpG"
   }
 ]

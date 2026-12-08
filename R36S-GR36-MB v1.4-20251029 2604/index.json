@@ -1,0 +1,16 @@
+[
+  {
+    "file": "rk3326-evb-lp3-v12-linux.dtb",
+    "type": "dtb",
+    "sha256": "66cf4670daa900aeccf94d6ea1a2be8fcaea9cf0d43fcb91b6319e059e8adced",
+    "console": "R36S",
+    "boardRevision": "GR36-MB v1.4-20251029 2604",
+    "manufacturer": "Game Console",
+    "soc": "RK3326",
+    "ram": "1GB",
+    "panelType": null,
+    "sourceSystem": "ArkOS",
+    "origin": "EmuElec",
+    "slug": "rk3326-evb-lp3-v12-linux-NTYsFpWM"
+  }
+]
