@@ -1,0 +1,16 @@
+[
+  {
+    "file": "rk3326-r36s-type1-panel3-linux-FIXED (1).dtb",
+    "type": "dtb",
+    "sha256": "6005e6caedc02c48495a0d92a09c23e2c73fd17548b58af4267e10fe7922ae4c",
+    "console": "RK3326",
+    "boardRevision": "R36s-v20 2025-05-18",
+    "manufacturer": "R36S Clone",
+    "soc": "RK3326",
+    "ram": "1GB",
+    "panelType": null,
+    "sourceSystem": "ArkOS",
+    "origin": "Original SD file modified with AI for Arkos4clones",
+    "slug": "rk3326-r36s-type1-panel3-linux-fixed-1-UAR52Aet"
+  }
+]
