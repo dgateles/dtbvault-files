@@ -1,0 +1,16 @@
+[
+  {
+    "file": "gameconsole_linux.dtb",
+    "type": "dtb",
+    "sha256": "9f5834581e2af12e4e2fb1a928e60a091bb2015278a420f4194af308af40ebe9",
+    "console": "RK3326",
+    "boardRevision": "HL-R45H-V22 2026-03-09",
+    "manufacturer": "Hardkernel",
+    "soc": "RK3326",
+    "ram": "1GB",
+    "panelType": null,
+    "sourceSystem": "ArkOS",
+    "origin": "Original SD",
+    "slug": "gameconsole-linux-c682Wcki"
+  }
+]
