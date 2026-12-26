@@ -1,0 +1,16 @@
+[
+  {
+    "file": "rk3326-r36s-linux.dtb",
+    "type": "dtb",
+    "sha256": "cddbfcd86e82d8a68b3a2298ff9f8e8de581684b6a634b91f52d9db6b4bdc96f",
+    "console": "R36S",
+    "boardRevision": "R36S-V12V 2023-08-18 2411",
+    "manufacturer": "Game Console",
+    "soc": "RK3326",
+    "ram": "1GB",
+    "panelType": null,
+    "sourceSystem": "Arkos",
+    "origin": "SD de fábrica",
+    "slug": "rk3326-r36s-linux-VQMH91lG"
+  }
+]
